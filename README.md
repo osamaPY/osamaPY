@@ -15,12 +15,15 @@ Python for most things; TypeScript when they need a screen.
 | [Flight Meetup](https://github.com/osamaPY/flight-meetup-agent) | A Telegram bot for friends flying in from different cities. Counts the bag fees, too. |
 | [Kidney Dialysis ML Pipeline](https://github.com/osamaPY/kidney-dialysis-ml-pipeline) | A small dialysis prediction pipeline built on synthetic patient records, with privacy notes and limits included. |
 | [Reasonloom](https://github.com/osamaPY/reasonloom) | A fork of LearnHarness, with subjects, a local source library, cited sessions, and review. |
+| [QuantForge](https://github.com/osamaPY/QuantForge) | A small systematic backtesting engine: vectorized costs, a signed order/fill/position model, walk-forward splits, leakage tests. |
 
 A couple of smaller ML notebooks: [Credit Card Fraud Detection](https://github.com/osamaPY/credit-card-fraud-detection) and [Airbnb Price Prediction](https://github.com/osamaPY/airbnb-price-prediction-ml).
 
 ### A few fixes upstream
 
-Merged PRs in [mlflow](https://github.com/mlflow/mlflow/pull/29298) (autolog trace finish_reason), [statsmodels](https://github.com/statsmodels/statsmodels/pull/12393) (GLM freq_weights check), [hallnotes](https://github.com/sstewart-architect/hallnotes/pull/51) (running version in Help), [tests-that-bite](https://github.com/arfin-parween/tests-that-bite/pull/9) ([#17](https://github.com/arfin-parween/tests-that-bite/pull/17)) (timeout cleanup, mutant reporting), [RepoBrain](https://github.com/study8677/repobrain/pull/247) (CLI output), and [Readme.skill](https://github.com/study8677/Readme.skill/pull/12) (DST-safe calendar arithmetic).
+50 PRs merged into repos I don't own over the last 12 months.
+
+Some favorites: [huggingface/datasets](https://github.com/huggingface/datasets/pull/9384) (`Dataset.map(num_proc>1)` on Python 3.15), [statsmodels](https://github.com/statsmodels/statsmodels/pull/12393) (GLM freq_weights check), [mlflow](https://github.com/mlflow/mlflow/pull/29298) (autolog trace finish_reason), [SNAGLINE](https://github.com/Under-Research-Labs/SNAGLINE/pulls?q=is%3Apr+author%3AosamaPY) (12 validation fixes), [polybot](https://github.com/cryptuon/polybot/pull/169), [mentat](https://github.com/cryptuon/mentat/pull/102), [repobrain](https://github.com/study8677/repobrain/pull/451), [wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck/pull/142), [autoxgb](https://github.com/esploro-group/autoxgb/pull/517), [hallnotes](https://github.com/sstewart-architect/hallnotes/pull/51) (running version in Help), [tests-that-bite](https://github.com/arfin-parween/tests-that-bite/pull/9) (timeout cleanup, mutant reporting), [calkit](https://github.com/calkit/calkit/pull/2461), [envlint](https://github.com/alihanyarali/envlint/pull/11), [Readme.skill](https://github.com/study8677/Readme.skill/pull/12).
 
 ### Away from the keyboard
 
