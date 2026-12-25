@@ -1,17 +1,17 @@
-# Oussama El Mir
+﻿# Oussama El Mir
 
 AI student at the University of Pavia. Junior AI engineer, part-time.
 Python for most things; TypeScript when they need a screen.
 
-[LinkedIn](https://www.linkedin.com/in/oussamaelmir143/) · [Email](mailto:oussama.elmir01@universitadipavia.it)
+[LinkedIn](https://www.linkedin.com/in/oussamaelmir143/) Â· [Email](mailto:oussama.elmir01@universitadipavia.it)
 
 ### Selected work
 
 | Project | What it does |
 | :--- | :--- |
-| [FlyQuant](https://github.com/osamaPY/FlyQuant) | A 3D course where a fruit fly teaches quant trading. 29 lessons, real Bitcoin days, and a piece of a real fly brain. Vibe coded for the love of the game. [Try it in your browser ↗](https://flyquant.space) |
+| [FlyQuant](https://github.com/osamaPY/FlyQuant) | A 3D course where a fruit fly teaches quant trading. 29 lessons, real Bitcoin days, and a piece of a real fly brain. Vibe coded for the love of the game. [Try it in your browser â†—](https://flyquant.space) |
 | [Financial Document Intelligence](https://github.com/osamaPY/financial-document-intelligence) | Find figures in synthetic financial reports, with the exact source line attached. No LLM. |
-| [CNN Simulation Lab](https://github.com/osamaPY/cnn-simulation-lab) | Draw a digit and follow it through a neural network. [Try it in your browser ↗](https://cnn-simulation-psi.vercel.app) |
+| [CNN Simulation Lab](https://github.com/osamaPY/cnn-simulation-lab) | Draw a digit and follow it through a neural network. [Try it in your browser â†—](https://cnn-simulation-psi.vercel.app) |
 | [Flight Meetup](https://github.com/osamaPY/flight-meetup-agent) | A Telegram bot for friends flying in from different cities. Counts the bag fees, too. |
 | [Kidney Dialysis ML Pipeline](https://github.com/osamaPY/kidney-dialysis-ml-pipeline) | A small dialysis prediction pipeline built on synthetic patient records, with privacy notes and limits included. |
 | [Reasonloom](https://github.com/osamaPY/reasonloom) | A fork of LearnHarness, with subjects, a local source library, cited sessions, and review. |
@@ -21,7 +21,7 @@ A couple of smaller ML notebooks: [Credit Card Fraud Detection](https://github.c
 
 ### A few fixes upstream
 
-50 PRs merged into repos I don't own over the last 12 months.
+110 PRs merged into repos I don't own over the last 12 months.
 
 Some favorites: [huggingface/datasets](https://github.com/huggingface/datasets/pull/9384) (`Dataset.map(num_proc>1)` on Python 3.15), [statsmodels](https://github.com/statsmodels/statsmodels/pull/12393) (GLM freq_weights check), [mlflow](https://github.com/mlflow/mlflow/pull/29298) (autolog trace finish_reason), [SNAGLINE](https://github.com/Under-Research-Labs/SNAGLINE/pulls?q=is%3Apr+author%3AosamaPY) (12 validation fixes), [polybot](https://github.com/cryptuon/polybot/pull/169), [mentat](https://github.com/cryptuon/mentat/pull/102), [repobrain](https://github.com/study8677/repobrain/pull/451), [wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck/pull/142), [autoxgb](https://github.com/esploro-group/autoxgb/pull/517), [hallnotes](https://github.com/sstewart-architect/hallnotes/pull/51) (running version in Help), [tests-that-bite](https://github.com/arfin-parween/tests-that-bite/pull/9) (timeout cleanup, mutant reporting), [calkit](https://github.com/calkit/calkit/pull/2461), [envlint](https://github.com/alihanyarali/envlint/pull/11), [Readme.skill](https://github.com/study8677/Readme.skill/pull/12).
 
