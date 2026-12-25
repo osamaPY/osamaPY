@@ -1,21 +1,42 @@
-﻿# Oussama El Mir
+<h1 align="center">Oussama El Mir</h1>
 
-AI student at the University of Pavia. Junior AI engineer, part-time.
-Python for most things; TypeScript when they need a screen.
+<p align="center">
+  <b>AI student at the University of Pavia · junior AI engineer, part-time</b><br/>
+  Python for most things; TypeScript when they need a screen.
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/oussamaelmir143/) Â· [Email](mailto:oussama.elmir01@universitadipavia.it)
+<p align="center">
+  <a href="https://www.linkedin.com/in/oussamaelmir143/">LinkedIn</a> ·
+  <a href="mailto:oussama.elmir01@universitadipavia.it">Email</a>
+</p>
+
+---
+
+### Now
+
+- Building **QuantForge** — a small systematic backtesting engine: vectorized costs, a signed order / fill / position model, walk-forward splits, leakage tests.
+- **110 PRs merged** upstream in the last 12 months.
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
 
 ### Selected work
 
 | Project | What it does |
 | :--- | :--- |
-| [FlyQuant](https://github.com/osamaPY/FlyQuant) | A 3D course where a fruit fly teaches quant trading. 29 lessons, real Bitcoin days, and a piece of a real fly brain. Vibe coded for the love of the game. [Try it in your browser â†—](https://flyquant.space) |
+| [FlyQuant](https://github.com/osamaPY/FlyQuant) | A 3D course where a fruit fly teaches quant trading. 29 lessons, real Bitcoin days, and a piece of a real fly brain. Vibe coded for the love of the game. [Try it in your browser ↗](https://flyquant.space) |
 | [Financial Document Intelligence](https://github.com/osamaPY/financial-document-intelligence) | Find figures in synthetic financial reports, with the exact source line attached. No LLM. |
-| [CNN Simulation Lab](https://github.com/osamaPY/cnn-simulation-lab) | Draw a digit and follow it through a neural network. [Try it in your browser â†—](https://cnn-simulation-psi.vercel.app) |
+| [CNN Simulation Lab](https://github.com/osamaPY/cnn-simulation-lab) | Draw a digit and follow it through a neural network. [Try it in your browser ↗](https://cnn-simulation-psi.vercel.app) |
 | [Flight Meetup](https://github.com/osamaPY/flight-meetup-agent) | A Telegram bot for friends flying in from different cities. Counts the bag fees, too. |
 | [Kidney Dialysis ML Pipeline](https://github.com/osamaPY/kidney-dialysis-ml-pipeline) | A small dialysis prediction pipeline built on synthetic patient records, with privacy notes and limits included. |
 | [Reasonloom](https://github.com/osamaPY/reasonloom) | A fork of LearnHarness, with subjects, a local source library, cited sessions, and review. |
-| [QuantForge](https://github.com/osamaPY/QuantForge) | A small systematic backtesting engine: vectorized costs, a signed order/fill/position model, walk-forward splits, leakage tests. |
+| [QuantForge](https://github.com/osamaPY/QuantForge) | Systematic backtesting in Python: transaction costs, causal signals, and performance metrics. |
 
 A couple of smaller ML notebooks: [Credit Card Fraud Detection](https://github.com/osamaPY/credit-card-fraud-detection) and [Airbnb Price Prediction](https://github.com/osamaPY/airbnb-price-prediction-ml).
 
